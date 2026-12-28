@@ -8,11 +8,12 @@
 
 body {
   margin: 0;
-  background: #080d20;
+  background-color: #080d20;
   color: #f8e9bd;
   font-family: Arial, sans-serif;
 }
 
-button, a {
+button,
+a {
   cursor: pointer;
 }
